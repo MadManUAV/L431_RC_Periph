@@ -2,17 +2,18 @@ name: Design Review (ERC/DRC)
 
 # Warn-only design-review gate: runs KiCad ERC + DRC (using the project's
 # custom .kicad_dru) on pull requests, uploads the reports, and posts/updates a
-# single summary comment on the PR. It never fails the check (warn-only) — the
-# comment is the signal.
+# single summary comment on the PR. On pull requests it never fails the check
+# (warn-only) and the comment is the signal. On pushes to master there is no
+# comment, so the run fails if ERC or DRC reports errors.
 #
 # Privilege separation: the `erc_drc` job runs the third-party kibot-config
 # action with `contents: read` ONLY. The `comment` job holds the
 # `pull-requests: write` token but runs only first-party code (gh CLI). This
 # keeps the write token out of reach of the third-party action.
 on:
-  pull_request:
+  push:
     branches: [master]
-    paths:
+    paths: &design_paths
       - '**.kicad_pcb'
       - '**.kicad_sch'
       - '**.kicad_pro'
@@ -22,6 +23,9 @@ on:
       - 'mad_lib/**'
       - 'design-review.kibot.yaml'
       - '.github/workflows/design-review.yaml'
+  pull_request:
+    branches: [master]
+    paths: *design_paths
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -68,12 +72,32 @@ jobs:
         name: design-review-report
         path: design_review
 
+    # KiBot exits non-zero for warnings too, so count real errors in the reports.
+    - name: Fail on errors (master only)
+      if: github.event_name == 'push'
+      env:
+        PROJECT_NAME: ${{ steps.proj.outputs.name }}
+      run: |
+        fail=0
+        for kind in erc drc; do
+          report="design_review/${PROJECT_NAME}-${kind}.txt"
+          if [ ! -f "$report" ]; then
+            echo "::error::Missing ${kind} report"
+            fail=1
+            continue
+          fi
+          errors=$(grep -cE '; *error' "$report" || true)
+          echo "${kind}: ${errors} error(s)"
+          [ "$errors" -eq 0 ] || fail=1
+        done
+        exit "$fail"
+
   comment:
     name: PR comment
     runs-on: ubuntu-latest
     needs: erc_drc
     # Only same-repo PRs get a writable token; skip (don't fail) on forks.
-    if: always() && github.event.pull_request.head.repo.full_name == github.event.pull_request.base.repo.full_name
+    if: always() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.event.pull_request.base.repo.full_name
     permissions:
       contents: read
       pull-requests: write     # write token here — no third-party action runs in this job

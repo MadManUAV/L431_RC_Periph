@@ -7,8 +7,8 @@ STM32L431 CAN node for ArduPilot AP_Periph. KiCad 9 design at the repo root;
 
 - After cloning, fetch submodules: `git submodule update --init --recursive`.
 - **Stay on KiCad 9.** CI runs KiCad 9 and cannot open files saved by KiCad 10.
-- The ERC/DRC job only runs on pull requests. When committing straight to
-  `master`, run the checks first:
+- ERC and DRC run in CI on every push to `master` and fail on errors. Run them
+  locally first:
 
 ```sh
 kicad-cli sch erc --severity-all L431_RC_Periph.kicad_sch
@@ -28,7 +28,7 @@ Board builds use the `Cimos/kibot-config` GitHub Action.
 | `build-datapacks.yaml` | PR, push to `master` | Fab files, 3D model, renders, panel |
 | `build-diff-action.yaml` | PR | Visual board diff |
 | `build-video-action.yaml` | push to `master` | Rotating board video |
-| `design-review.yaml` | PR | ERC/DRC report, never blocks |
+| `design-review.yaml` | PR, push to `master` | ERC/DRC. Report only on PRs, fails on errors on `master` |
 | `kicad-happy.yml`, `kicad-happy-comment.yml` | PR | Automated design checks |
 | `release.yaml` | tag `v*` | Build everything and publish a release |
 
