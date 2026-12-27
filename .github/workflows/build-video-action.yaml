@@ -55,7 +55,9 @@ jobs:
       # ffmpeg is preinstalled on ubuntu-latest; install only if missing.
       continue-on-error: true
       run: |
-        set -uo pipefail
+        set -euo pipefail
+        # The render container writes as root; take ownership so the MP4 can be saved.
+        sudo chown -R "$(id -u):$(id -g)" output_video
         command -v ffmpeg >/dev/null || { sudo apt-get update && sudo apt-get install -y ffmpeg; }
         # Collect rendered PNG frames in deterministic order (blender_export
         # writes them with a _NNN suffix, possibly under a subdir).
@@ -73,10 +75,11 @@ jobs:
           cp "$f" "$(printf '.frames_seq/f_%05d.png' "$i")"
           i=$((i + 1))
         done
-        # pad to even dimensions (libx264 requirement); yuv420p flattens alpha.
+        # Put the transparent frames on white, then pad to even dimensions
+        # (libx264 requirement).
         ffmpeg -y -framerate 30 -i '.frames_seq/f_%05d.png' \
           -c:v libx264 -pix_fmt yuv420p \
-          -vf "pad=ceil(iw/2)*2:ceil(ih/2)*2" \
+          -vf "format=rgba,split[bg][fg];[bg]lutrgb=r=255:g=255:b=255:a=255[bg];[bg][fg]overlay,pad=ceil(iw/2)*2:ceil(ih/2)*2" \
           "output_video/${PROJECT_NAME}-3d.mp4"
         rm -rf .frames_seq
         echo "Wrote output_video/${PROJECT_NAME}-3d.mp4"
