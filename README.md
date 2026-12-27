@@ -2,9 +2,9 @@
 
 A small CAN node for [ArduPilot](https://ardupilot.org/), built around the STM32L431. It connects an RC receiver to a flight controller over DroneCAN, and can also read two analogue voltages or drive an I2C device such as a compass. It runs ArduPilot's AP_Periph firmware.
 
-**Status:** ready for fabrication review. ERC and DRC report no errors. No bring-up results are recorded in this repo yet.
+**Status:** v0.2.0 is ready to fabricate, but no board has been brought up yet. ERC and DRC report no errors. See the [roadmap](ROADMAP.md) for what is next.
 
-> **Do not build from v0.1.0 or v0.1.1.** Those releases power the CAN transceiver from 3.3 V (it needs 5 V) and give it the wrong footprint. Both are fixed on `master`.
+> **Do not build from v0.1.0 or v0.1.1.** Those releases power the CAN transceiver from 3.3 V (it needs 5 V) and give it the wrong footprint. Use [v0.2.0](https://github.com/MadManUAV/L431_RC_Periph/releases/tag/v0.2.0) or later.
 
 ![Board, top, 3/4 view](resources/images/L431_RC_Periph-3D_blender_top.png)
 
@@ -85,9 +85,11 @@ GitHub Actions in [`.github/workflows/`](.github/workflows/) drive the builds th
 - `build-datapacks.yaml`: gerbers, drills, BOM, position files, 3D model, renders and panel
 - `build-video-action.yaml`: rotating board video
 - `build-diff-action.yaml`: visual diff on pull requests
-- `design-review.yaml`: ERC and DRC report on pull requests
+- `design-review.yaml`: ERC and DRC on pushes and pull requests
 - `kicad-happy.yml` and `kicad-happy-comment.yml`: automated design checks on pull requests
 - `release.yaml`: builds everything and publishes a release for each `v*` tag
+
+Fab files, BOM, 3D model and panel for each version are on the [releases page](https://github.com/MadManUAV/L431_RC_Periph/releases).
 
 ## Renders
 
