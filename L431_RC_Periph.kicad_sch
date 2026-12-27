@@ -3968,7 +3968,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "RC0402FR-075K1L"
 			(at 251.46 133.35 0)
 			(effects
 				(font
@@ -4389,7 +4389,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C965811"
+		(property "LCSC" "C6848499"
 			(at 161.29 186.69 0)
 			(effects
 				(font
@@ -4450,7 +4450,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/app/datasheet/mlcc/upy-gphc_x5r_4v-to-50v.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C15850.pdf"
 			(at 100.33 35.56 0)
 			(effects
 				(font
@@ -4468,7 +4468,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "$0.47"
+		(property "Price" "$0.16"
 			(at 100.33 35.56 0)
 			(effects
 				(font
@@ -4504,7 +4504,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier PN" "311-1869-1-ND"
+		(property "Supplier PN" "1276-2891-1-ND"
 			(at 100.33 35.56 0)
 			(effects
 				(font
@@ -4513,7 +4513,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 100.33 35.56 0)
 			(effects
 				(font
@@ -4522,7 +4522,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0805KKX5R8BB106"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 100.33 35.56 0)
 			(effects
 				(font
@@ -4540,7 +4540,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2932476"
+		(property "LCSC" "C15850"
 			(at 100.33 35.56 0)
 			(effects
 				(font
@@ -4602,7 +4602,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/150060VS75000.pdf"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/150060BS75000.pdf"
 			(at 140.97 186.69 0)
 			(effects
 				(font
@@ -4683,7 +4683,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C965807"
+		(property "LCSC" "C5197644"
 			(at 140.97 186.69 0)
 			(effects
 				(font
@@ -4914,7 +4914,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "RC0402FR-075K1L"
 			(at 251.46 149.86 0)
 			(effects
 				(font
@@ -5122,7 +5122,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "RC0402FR-075K1L"
 			(at 251.46 139.7 0)
 			(effects
 				(font
@@ -6086,7 +6086,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "RC0402FR-075K1L"
 			(at 251.46 101.6 0)
 			(effects
 				(font
@@ -6201,7 +6201,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/app/datasheet/mlcc/upy-gphc_x5r_4v-to-50v.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C15850.pdf"
 			(at 153.67 35.56 0)
 			(effects
 				(font
@@ -6219,7 +6219,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "$0.47"
+		(property "Price" "$0.16"
 			(at 153.67 35.56 0)
 			(effects
 				(font
@@ -6255,7 +6255,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier PN" "311-1869-1-ND"
+		(property "Supplier PN" "1276-2891-1-ND"
 			(at 153.67 35.56 0)
 			(effects
 				(font
@@ -6264,7 +6264,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 153.67 35.56 0)
 			(effects
 				(font
@@ -6273,7 +6273,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0805KKX5R8BB106"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 153.67 35.56 0)
 			(effects
 				(font
@@ -6291,7 +6291,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2932476"
+		(property "LCSC" "C15850"
 			(at 153.67 35.56 0)
 			(effects
 				(font
@@ -6670,7 +6670,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/app/datasheet/mlcc/upy-gphc_x5r_4v-to-50v.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C15850.pdf"
 			(at 110.49 35.56 0)
 			(effects
 				(font
@@ -6688,7 +6688,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "$0.47"
+		(property "Price" "$0.16"
 			(at 110.49 35.56 0)
 			(effects
 				(font
@@ -6724,7 +6724,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier PN" "311-1869-1-ND"
+		(property "Supplier PN" "1276-2891-1-ND"
 			(at 110.49 35.56 0)
 			(effects
 				(font
@@ -6733,7 +6733,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 110.49 35.56 0)
 			(effects
 				(font
@@ -6742,7 +6742,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0805KKX5R8BB106"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 110.49 35.56 0)
 			(effects
 				(font
@@ -6760,7 +6760,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2932476"
+		(property "LCSC" "C15850"
 			(at 110.49 35.56 0)
 			(effects
 				(font
@@ -6848,7 +6848,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "RC0402FR-075K1L"
 			(at 251.46 91.44 0)
 			(effects
 				(font
@@ -6931,7 +6931,7 @@
 		(at 271.78 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -8439,7 +8439,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-071KL"
+		(property "MPN" "RC0402FR-075K1L"
 			(at 251.46 85.09 0)
 			(effects
 				(font
@@ -9306,6 +9306,26 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 101.6 82.55) (xy 106.68 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe05042c-7c19-4301-84b8-b4efce169ecf")
+	)
+	(label "+5V"
+		(at 101.6 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fdbae98e-25c2-454c-9848-1ae9479b1fd2")
+	)
 	(sheet
 		(at 106.68 77.47)
 		(size 40.64 58.42)
@@ -9339,6 +9359,16 @@
 				)
 				(justify left top)
 				(hide yes)
+			)
+		)
+		(pin "5V" input
+			(at 106.68 82.55 180)
+			(uuid "8c519c6a-27db-4de6-8005-0f24f3d548f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "3V3" input
