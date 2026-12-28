@@ -5,6 +5,7 @@
 | Base design and routing | Done | 4-layer board, 19.5 x 17.5 mm |
 | CI builds | Done | Fab files, renders, 3D model and panel for every version |
 | Design fixes (v0.2.0) | Done | CAN supply, U3 footprint, BOOT0 and part numbers corrected |
+| 6S battery input (v0.2.1) | Done | Out1 reads up to 31.4 V instead of 9.9 V |
 | Order boards | Next | Check stock of U3, X1 and FB1 first; LCSC had none in December 2026 |
 | Bring-up | Next | See the checklist below |
 | Firmware | Next | Start from ArduPilot `MatekL431-RC` |
@@ -26,5 +27,5 @@
 5. About 118 ohm between CAN H and CAN L with power off.
 6. With firmware loaded, the node shows up on the CAN bus.
 7. RC input works on J3 pin 2.
-8. 5.0 V on Out1 and Out2 reads about 1.67 V at the MCU.
+8. With 5.0 V applied, the MCU reads about 0.53 V on Out1 and 1.67 V on Out2.
 9. I2C works on J3 after moving JP1 and JP2.

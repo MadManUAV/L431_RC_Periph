@@ -6041,7 +6041,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5K1"
+		(property "Value" "1K2"
 			(at 254 102.8699 0)
 			(effects
 				(font
@@ -6086,7 +6086,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0402FR-075K1L"
+		(property "MPN" "RC0402FR-071K2L"
 			(at 251.46 101.6 0)
 			(effects
 				(font
@@ -6104,7 +6104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "RES 5.1K OHM 1% 1/16W 0402"
+		(property "Rating" "RES 1.2K OHM 1% 1/16W 0402"
 			(at 251.46 101.6 0)
 			(effects
 				(font
@@ -6122,7 +6122,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier PN" "311-5.10KLRCT-ND"
+		(property "Supplier PN" "311-1.20KLRCT-ND"
 			(at 251.46 101.6 0)
 			(effects
 				(font
@@ -6140,7 +6140,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C105872"
+		(property "LCSC" "C138040"
 			(at 251.46 101.6 0)
 			(effects
 				(font

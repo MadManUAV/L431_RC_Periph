@@ -2,9 +2,9 @@
 
 A small CAN node for [ArduPilot](https://ardupilot.org/), built around the STM32L431. It connects an RC receiver to a flight controller over DroneCAN, and can also read two analogue voltages or drive an I2C device such as a compass. It runs ArduPilot's AP_Periph firmware.
 
-**Status:** v0.2.0 is ready to fabricate, but no board has been brought up yet. ERC and DRC report no errors. See the [roadmap](ROADMAP.md) for what is next.
+**Status:** v0.2.1 is ready to fabricate, but no board has been brought up yet. ERC and DRC report no errors. See the [roadmap](ROADMAP.md) for what is next.
 
-> **Do not build from v0.1.0 or v0.1.1.** Those releases power the CAN transceiver from 3.3 V (it needs 5 V) and give it the wrong footprint. Use [v0.2.0](https://github.com/MadManUAV/L431_RC_Periph/releases/tag/v0.2.0) or later.
+> **Do not build from v0.1.0 or v0.1.1.** Those releases power the CAN transceiver from 3.3 V (it needs 5 V) and give it the wrong footprint. Use [v0.2.1](https://github.com/MadManUAV/L431_RC_Periph/releases/tag/v0.2.1) or later; v0.2.0 only measures batteries up to 2S.
 
 ![Board, top, 3/4 view](resources/images/L431_RC_Periph-3D_blender_top.png)
 
@@ -46,7 +46,14 @@ Datasheets for the main parts are in [`resources/datasheets/`](resources/datashe
 
 **Solder jumpers.** JP1 sets pin 5 and JP2 sets pin 6. Both come bridged 1-2 (battery input). For I2C, cut 1-2 and bridge 2-3 on both; the 5.1k pull-ups are already fitted.
 
-The battery inputs divide by 3, so 9.9 V reads as full scale. Do not connect a 3S or larger battery directly.
+**Battery inputs**
+
+| Input | For | Divides by | Full scale |
+|---|---|---|---|
+| Out1 | Battery voltage, up to 6S (25.2 V) | 9.5 | 31.4 V |
+| Out2 | Current sensor output, never a battery | 3 | 9.9 V |
+
+Set the firmware's battery voltage multiplier to 9.5. Never connect a battery to either pin when its jumper is set to I2C: that pin then goes straight to the MCU.
 
 **Termination.** The CAN termination is always connected, so this board should sit at the end of the bus. For use in the middle of a bus, leave out R13, R14 and C12.
 

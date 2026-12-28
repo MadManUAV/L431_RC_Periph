@@ -1171,7 +1171,7 @@
 				)
 			)
 		)
-		(property "Value" "5K1"
+		(property "Value" "1K2"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "9d823ce2-2020-440b-a8f4-e1389432a274")
@@ -1219,7 +1219,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-075K1L"
+		(property "MPN" "RC0402FR-071K2L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1245,7 +1245,7 @@
 				)
 			)
 		)
-		(property "Rating" "RES 5.1K OHM 1% 1/16W 0402"
+		(property "Rating" "RES 1.2K OHM 1% 1/16W 0402"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1271,7 +1271,7 @@
 				)
 			)
 		)
-		(property "Supplier PN" "311-5.10KLRCT-ND"
+		(property "Supplier PN" "311-1.20KLRCT-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1297,7 +1297,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105872"
+		(property "LCSC" "C138040"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")

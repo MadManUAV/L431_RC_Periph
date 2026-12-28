@@ -5,7 +5,7 @@
 	(uuid "9a703571-8b69-4aa3-8e51-7c55b2d9ccc9")
 	(paper "A4")
 	(lib_symbols)
-	(text "Battery input dividers (R8/R9/R10 and R3/R4/R5)\n\n3 x 5.1k: ADC = Vin x 5.1k / 15.3k = Vin / 3\n5.0 V in gives 1.67 V at the ADC\n9.9 V in gives 3.3 V, full scale\n\nDo not connect 3S (12.6 V) or higher"
+	(text "Out1, battery voltage (R8/R9/R10), up to 6S\nADC = Vin x 1.2k / 11.4k = Vin / 9.5\n25.2 V in gives 2.65 V, 31.4 V is full scale\n\nOut2, current sensor output (R3/R4/R5)\nADC = Vin x 5.1k / 15.3k = Vin / 3\n9.9 V is full scale. Do not connect a battery"
 		(exclude_from_sim no)
 		(at 218.44 100.33 0)
 		(effects
